@@ -5,6 +5,10 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://seosan-info.github.io/changnyeong/special.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://seosan-info.github.io/changnyeong/guide/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -99,11 +103,5 @@
   <url>
     <loc>https://seosan-info.github.io/changnyeong/guide/dong/gilgok-myeon/</loc>
     <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://seosan-info.github.io/changnyeong/special.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
   </url>
 </urlset>
